@@ -1,0 +1,16 @@
+.grad{background:linear-gradient(180deg,#22d3ee,#0891b2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-link{color:#b6c0cf;transition:color .2s}
+.nav-link:hover,.nav-link.active{color:#22d3ee}
+.btn-main,.btn-ghost{display:inline-block;padding:.85rem 1.8rem;border-radius:999px;font-weight:600;transition:transform .2s,box-shadow .2s}
+.btn-main{background:#06b6d4;color:#05070d;box-shadow:0 8px 30px rgba(6,182,212,.3)}
+.btn-ghost{border:1px solid rgba(255,255,255,.2);color:#fff}
+.btn-main:hover,.btn-ghost:hover{transform:translateY(-3px)}
+.title{font-family:'Space Grotesk',sans-serif;font-weight:700;color:#fff;font-size:2.5rem}
+.card{border:1px solid rgba(255,255,255,.08);background:#0b1120;border-radius:1.25rem;padding:1.75rem;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:#06b6d4}
+.field{width:100%;background:#0b1120;border:1px solid rgba(255,255,255,.12);border-radius:.75rem;padding:.9rem 1rem;color:#fff}
+.field:focus{outline:2px solid #06b6d4}
+.bar{height:100%;width:0;background:#06b6d4;border-radius:99px;transition:width 1.2s ease}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+.reveal.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}*{transition:none!important}}
